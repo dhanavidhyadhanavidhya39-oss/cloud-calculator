@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cloud-calculator",
+  "main": "./worker.js",
+  "compatibility_date": "2026-12-21",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "calculator_db",
+      "database_id": "6bd83de0-f014-441a-8b98-a234e0cb382a"
+    }
+  ]
+}
